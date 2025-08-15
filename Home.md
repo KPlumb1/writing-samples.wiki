@@ -24,7 +24,7 @@ _In this section provide an example of the conceptual information you plan to pr
 ## Heading 2
 
 ### Heading 3
-
+![SunSet](https://github.com/KPlumb1/writing-samples/blob/main/IMG_1235.JPG)
 Welcome to the writing-samples wiki!
 
 [kplumb1@gmail.com](mailto:kplumb1@gmail.com)
