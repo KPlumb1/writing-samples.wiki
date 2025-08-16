@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#my-topic-subtitle)
+3. [My Topic Subtitle 3](#this-is-a-long-title)
+
 # Heading 1
 
 | col1 | col2| col3 |
@@ -23,8 +28,16 @@ _In this section provide an example of the conceptual information you plan to pr
 
 ## Heading 2
 
-### Heading 3
+### This Is a Long Title
+
 ![SunSet](https://github.com/KPlumb1/writing-samples/blob/main/IMG_1235.JPG)
 Welcome to the writing-samples wiki!
 
 [kplumb1@gmail.com](mailto:kplumb1@gmail.com)
+
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
